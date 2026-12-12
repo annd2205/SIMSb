@@ -27,6 +27,7 @@
     <ProjectReference Include="..\SIMS.Domain\SIMS.Domain.csproj" />
     <ProjectReference Include="..\SIMS.Infrastructure\SIMS.Infrastructure.csproj" />
     <ProjectReference Include="..\SIMS.Persistence\SIMS.Persistence.csproj" />
+    <ProjectReference Include="..\SIMS.Web\SIMS.Web.csproj" />
   </ItemGroup>
 
 </Project>
